@@ -1,0 +1,86 @@
+{
+  "LN-001": {
+    "covenants": [
+      {
+        "name": "Annual ESG Disclosure",
+        "status": "OK",
+        "lastReviewed": "2025-12-01"
+      },
+      {
+        "name": "CO₂ Reduction Target",
+        "status": "OK",
+        "lastReviewed": "2025-12-10"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-09-30",
+        "title": "Covenant Review Completed",
+        "description": "All sustainability covenants satisfied",
+        "status": "OK"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Annual ESG Audit",
+        "dueDate": "2025-12-31",
+        "completed": true
+      },
+      {
+        "name": "Emission Reduction Certification",
+        "dueDate": "2026-06-30",
+        "completed": false
+      }
+    ]
+  },
+
+  "LN-002": {
+    "covenants": [
+      {
+        "name": "EV Fleet Expansion Target",
+        "status": "OK",
+        "lastReviewed": "2025-11-20"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-11-01",
+        "title": "Quarterly Covenant Review",
+        "description": "EV adoption targets on track",
+        "status": "OK"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Add 100 Electric Vehicles",
+        "dueDate": "2026-03-31",
+        "completed": false
+      }
+    ]
+  },
+
+  "LN-003": {
+    "covenants": [
+      {
+        "name": "Minimum Energy Efficiency Rating",
+        "status": "BREACH",
+        "lastReviewed": "2025-12-15"
+      },
+      {
+        "name": "Quarterly Sustainability Report",
+        "status": "WATCH",
+        "lastReviewed": "2025-12-20"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-10-01",
+        "title": "Covenant Breach Identified",
+        "description": "Energy efficiency targets not met for Q3",
+        "status": "BREACH"
+      },
+      {
+        "date": "2025-11-15",
+        "title": "Remediation Plan Submitted",
+        "description": "Borrower submitted corrective action plan",
+        "st

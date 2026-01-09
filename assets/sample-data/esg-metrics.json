@@ -1,0 +1,55 @@
+{
+  "LN-001": {
+    "environmental": {
+      "carbonReductionPct": 42,
+      "renewableEnergyUsagePct": 85,
+      "energyEfficiencyRating": "A+"
+    },
+    "social": {
+      "jobsCreated": 120,
+      "communityImpact": "High",
+      "healthAndSafetyIncidents": 0
+    },
+    "governance": {
+      "boardIndependencePct": 60,
+      "regulatoryBreaches": 0,
+      "auditRating": "Strong"
+    }
+  },
+
+  "LN-002": {
+    "environmental": {
+      "carbonReductionPct": 35,
+      "renewableEnergyUsagePct": 70,
+      "energyEfficiencyRating": "A"
+    },
+    "social": {
+      "jobsCreated": 75,
+      "communityImpact": "Medium",
+      "healthAndSafetyIncidents": 1
+    },
+    "governance": {
+      "boardIndependencePct": 50,
+      "regulatoryBreaches": 0,
+      "auditRating": "Satisfactory"
+    }
+  },
+
+  "LN-003": {
+    "environmental": {
+      "carbonReductionPct": 18,
+      "renewableEnergyUsagePct": 40,
+      "energyEfficiencyRating": "B"
+    },
+    "social": {
+      "jobsCreated": 45,
+      "communityImpact": "Low",
+      "healthAndSafetyIncidents": 3
+    },
+    "governance": {
+      "boardIndependencePct": 45,
+      "regulatoryBreaches": 1,
+      "auditRating": "Weak"
+    }
+  }
+}

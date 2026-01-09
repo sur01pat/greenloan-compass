@@ -1,0 +1,35 @@
+[
+  {
+    "loanId": "LN-001",
+    "borrowerName": "SunRise Solar Pvt Ltd",
+    "loanType": "Renewable Energy",
+    "principalAmount": 50000000,
+    "outstandingAmount": 42000000,
+    "interestRate": 8.5,
+    "startDate": "2024-01-15",
+    "maturityDate": "2032-01-15",
+    "status": "ACTIVE"
+  },
+  {
+    "loanId": "LN-002",
+    "borrowerName": "GreenMove Logistics",
+    "loanType": "Electric Vehicles",
+    "principalAmount": 20000000,
+    "outstandingAmount": 18000000,
+    "interestRate": 9.1,
+    "startDate": "2023-06-01",
+    "maturityDate": "2028-06-01",
+    "status": "ACTIVE"
+  },
+  {
+    "loanId": "LN-003",
+    "borrowerName": "Urban Homes LLP",
+    "loanType": "Energy Efficient Housing",
+    "principalAmount": 15000000,
+    "outstandingAmount": 14500000,
+    "interestRate": 8.9,
+    "startDate": "2022-03-10",
+    "maturityDate": "2037-03-10",
+    "status": "DELINQUENT"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "loanId": "LN-001",
+    "expectedCO2ReductionTons": 1200,
+    "actualCO2ReductionTons": 1150,
+    "expectedEnergySavingsKwh": 500000,
+    "actualEnergySavingsKwh": 480000,
+    "lastUpdated": "2025-12-31"
+  },
+  {
+    "loanId": "LN-002",
+    "expectedCO2ReductionTons": 600,
+    "actualCO2ReductionTons": 400,
+    "expectedEnergySavingsKwh": 200000,
+    "actualEnergySavingsKwh": 120000,
+    "lastUpdated": "2025-12-31"
+  }
+]
